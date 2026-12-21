@@ -1,0 +1,15 @@
+{
+  "name": "Slang Translate",
+  "description": "PT-BR com gírias -> inglês americano informal ao enviar; inglês -> PT-BR ao receber; botão de ativação e preview antes do envio.",
+  "authors": [
+    {
+      "name": "voce",
+      "id": "0"
+    }
+  ],
+  "main": "index.js",
+  "hash": "c5c9dfb311743136a73a5286403cb371101f5a44932a4a4028ddbc5b6cf40fef",
+  "vendetta": {
+    "icon": "LanguageIcon"
+  }
+}
