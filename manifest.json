@@ -1,0 +1,15 @@
+{
+    "name": "Slang Translate",
+    "description": "PT-BR com girias -> EN com girias ao enviar, EN -> PT-BR ao receber, com botao na barra de chat e API OpenAI-compatible",
+    "authors": [
+        {
+            "name": "voce",
+            "id": "0"
+        }
+    ],
+    "main": "index.js",
+    "hash": "e730dae6c28f36c9cb7cff3224cbf0042d43da0ed16348b96ccdd2a103cfdf76",
+    "vendetta": {
+        "icon": "LanguageIcon"
+    }
+}
